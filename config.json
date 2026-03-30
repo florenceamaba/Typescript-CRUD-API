@@ -1,0 +1,10 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "amaba",
+    "password": "amaba123",
+    "database": "typescript_crud_api"
+  },
+  "secret": "your_jwt_secret"
+}
